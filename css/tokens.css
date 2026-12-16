@@ -1,0 +1,74 @@
+/* ==========================================================================
+   Gifting Gesture — Design System Tokens
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --bg-ivory: #FFFDF9;
+  --bg-champagne: #F5EFE5;
+  --bg-champagne-soft: #FAF6EE;
+  --bg-sage-tint: #F1F3EE;
+  --bg-terracotta-tint: #F8EFEA;
+
+  --sage: #A3AD96;
+  --sage-deep: #4E5943;
+  --terracotta: #B87860;
+  --terracotta-deep: #8E513B;
+  --gold: #C4A36A;
+  --gold-deep: #8A6D3B;
+  --charcoal: #34332F;
+  --charcoal-soft: #5A5852;
+  --charcoal-muted: #737069;
+
+  /* Borders & Surfaces */
+  --border-subtle: rgba(52, 51, 47, 0.1);
+  --border-medium: rgba(52, 51, 47, 0.18);
+  --border-gold: rgba(196, 163, 106, 0.42);
+  --surface-card: #FFFFFF;
+  --surface-elevated: #FFFDF9;
+
+  /* Semantic Status (Accessible AA contrast) */
+  --status-success: #2F5D3A;
+  --status-success-bg: #EDF5EF;
+  --status-error: #9B2C2C;
+  --status-error-bg: #FDF2F2;
+  --status-info: #5E4B2B;
+  --status-info-bg: #FBF6EB;
+
+  /* Typography */
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+  --text-2xl: clamp(1.625rem, 1.35rem + 1vw, 2.25rem);
+  --text-3xl: clamp(2rem, 1.6rem + 1.6vw, 3rem);
+  --text-hero: clamp(2.35rem, 1.8rem + 2.3vw, 3.85rem);
+
+  /* Radii & Shadows */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 3px rgba(52, 51, 47, 0.05);
+  --shadow-sm: 0 6px 20px rgba(52, 51, 47, 0.06);
+  --shadow-md: 0 14px 36px rgba(52, 51, 47, 0.09);
+  --shadow-lg: 0 24px 56px rgba(52, 51, 47, 0.14);
+
+  /* Spacing & Layout */
+  --container-max: 1280px;
+  --container-narrow: 920px;
+  --space-section: clamp(3.5rem, 5.5vw, 5.75rem);
+  --header-height: 76px;
+
+  /* Transitions */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 280ms;
+}
