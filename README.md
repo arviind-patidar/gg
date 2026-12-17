@@ -17,7 +17,7 @@ Built with semantic HTML5, CSS3, and Vanilla JavaScript for zero-dependency stat
 
 ## Pre-Launch Checklist (Before Going Live on Hostinger)
 
-1. **WhatsApp Number & Contact Details:** Update `whatsappNumber`, `whatsappDisplay`, `supportEmail`, `studioAddress`, and `instagramUrl` in `js/config.js` and footer links.
+1. **WhatsApp Number & Contact Details:** Update `whatsappNumber`, `whatsappDisplay`, `supportEmail`, and `studioAddress` in `js/config.js` and footer links if needed.
 2. **Domain Canonicals:** Replace `https://www.giftinggesture.in` in `<link rel="canonical">`, Open Graph tags, `sitemap.xml`, and `robots.txt` with your live domain.
 3. **Payment Gateway:** Connect `/api/create-razorpay-order` and live Razorpay `key_id` in `js/config.js` + `checkout.html` when backend order creation is ready.
 4. **Bulk & Newsletter Endpoints:** Connect `bulk-order.html`, `contact.html`, and the homepage newsletter form to your backend/CRM/email webhook.

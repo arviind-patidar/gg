@@ -12,15 +12,12 @@ window.GIFTING_CONFIG = {
   currencySymbol: '₹',
   currencyCode: 'INR',
 
-  // Configurable WhatsApp concierge number (E.164 digits without '+' or spaces)
-  // Replace '919000000000' with your verified business WhatsApp number.
-  whatsappNumber: '919000000000',
-  whatsappDisplay: '+91 90000 00000 (Placeholder)',
-  supportEmail: 'concierge@giftinggesture.in',
-  studioAddress: '14, Indiranagar 100 Feet Road, Bengaluru, Karnataka 560038 (Studio Appointment Placeholder)',
+  // Configurable WhatsApp support number (E.164 digits without '+' or spaces)
+  whatsappNumber: '919057548892',
+  whatsappDisplay: '9057548892',
+  supportEmail: 'hello@giftinggesture.in',
+  studioAddress: 'Nimbahera, Rajasthan (Serviceable across India)',
   workingHours: 'Monday – Saturday, 10:00 AM – 7:00 PM IST',
-  instagramHandle: '@giftinggesture.in',
-  instagramUrl: 'https://instagram.com/', // Replace with official brand profile URL
 
   // Payment Gateway Integration Readiness
   paymentGateway: {

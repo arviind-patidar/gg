@@ -447,7 +447,7 @@ document.addEventListener('DOMContentLoaded', () => {
           result.textContent = `PIN ${pin} (Karnataka): Deliverable in 2–4 business days via insured surface/express courier.`;
         } else {
           result.style.color = 'var(--status-info)';
-          result.textContent = `PIN ${pin} (Pan-India): Deliverable in 4–6 business days. For bulk venue deliveries outside Karnataka, chat with our WhatsApp concierge.`;
+          result.textContent = `PIN ${pin} (Pan-India): Deliverable in 4–6 business days. For bulk venue deliveries outside Karnataka, chat with our WhatsApp support team.`;
         }
       });
     }
@@ -654,7 +654,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="notice notice--info" style="display: grid; gap: 0.75rem;">
           <h2 style="font-size: 1.25rem;">Order Request Saved (${UI.escapeHtml(saved.referenceId)})</h2>
           <p><strong>No online payment has been charged.</strong> Live Razorpay / UPI payment processing requires connecting your backend order endpoint (<code>${UI.escapeHtml(CONFIG.paymentGateway.orderEndpointPlaceholder)}</code>) and live merchant keys.</p>
-          <p>You can send this verified order summary directly to our Bengaluru concierge on WhatsApp to complete payment &amp; dispatch:</p>
+          <p>You can send this verified order summary directly to our team on WhatsApp to complete payment &amp; dispatch:</p>
           <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
             <a href="${UI.buildWhatsAppUrl(waMsg)}" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Send Order via WhatsApp ↗</a>
             <a href="index.html" class="btn btn--secondary">Return Home</a>

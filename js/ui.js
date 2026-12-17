@@ -445,7 +445,7 @@ window.GIFTING_UI = (() => {
           <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
             <a href="cart.html" class="btn btn--secondary btn--sm">Shopping Bag (${STORE.getCartCount()})</a>
             <a href="bulk-order.html" class="btn btn--secondary btn--sm">Bulk Order Enquiry</a>
-            <a href="contact.html" class="btn btn--secondary btn--sm">Contact Concierge</a>
+            <a href="contact.html" class="btn btn--secondary btn--sm">Contact Support</a>
           </div>
         </div>
         ${
@@ -478,7 +478,7 @@ window.GIFTING_UI = (() => {
     wrap.innerHTML = `
       <div id="gg-wa-popover" class="whatsapp-popover" hidden>
         <div class="whatsapp-popover__head">
-          <strong class="whatsapp-popover__title">WhatsApp Gifting Concierge</strong>
+          <strong class="whatsapp-popover__title">WhatsApp Gifting Support</strong>
           <button type="button" class="icon-btn" id="gg-wa-close" style="min-inline-size: 32px; min-block-size: 32px;" aria-label="Close WhatsApp options">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
           </button>
