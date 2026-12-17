@@ -81,9 +81,9 @@
                 </div>
                 <div class="field">
                   <label for="co-phone" class="field__label">Mobile Number <span class="field__req" aria-hidden="true">*</span></label>
-                  <span id="co-phone-hint" class="field__hint">10-digit Indian mobile number</span>
-                  <input type="tel" id="co-phone" name="phone" class="field__control" autocomplete="tel" inputmode="tel" pattern="[0-9+\-\s]{10,15}" required aria-describedby="co-phone-hint" data-error="co-phone-err">
-                  <div id="co-phone-err" class="field__error">Please enter a valid 10-digit mobile number.</div>
+                  <span id="co-phone-hint" class="field__hint">10-digit Indian mobile number (with optional +91)</span>
+                  <input type="tel" id="co-phone" name="phone" class="field__control" autocomplete="tel" inputmode="tel" pattern="(?:\+?91[\-\s]?)?[6-9]\d{9}" required aria-describedby="co-phone-hint" data-error="co-phone-err">
+                  <div id="co-phone-err" class="field__error">Please enter a valid 10-digit Indian mobile number.</div>
                 </div>
               </div>
               <div class="field" style="margin-block-start: 1rem;">

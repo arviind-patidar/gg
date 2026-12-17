@@ -57,7 +57,7 @@
         const renderBestsellers = () => {
           let items = DATA.filterProducts({ priceBracket: activeBracket });
           if (activeBracket === 'all') {
-            items = items.filter((p) => p.bestseller).slice(0, 8);
+            items = items.filter((p) => p.featuredBudget).slice(0, 8);
           } else {
             items = items.slice(0, 8);
           }
@@ -664,7 +664,24 @@
       const productSelect = document.getElementById('bulk-product');
       const qtyInput = document.getElementById('bulk-qty');
       const qtyTierHint = document.getElementById('bulk-qty-tier');
+      const dateInput = document.getElementById('bulk-date');
       const productParam = new URLSearchParams(window.location.search).get('product');
+
+      if (dateInput) {
+        const now = new Date();
+        const yyyy = now.getFullYear();
+        const mm = String(now.getMonth() + 1).padStart(2, '0');
+        const dd = String(now.getDate()).padStart(2, '0');
+        const todayIso = `${yyyy}-${mm}-${dd}`;
+        dateInput.min = todayIso;
+        dateInput.addEventListener('change', () => {
+          if (dateInput.value && dateInput.value < todayIso) {
+            dateInput.setCustomValidity('Please select today or a future delivery date.');
+          } else {
+            dateInput.setCustomValidity('');
+          }
+        });
+      }
 
       if (productSelect) {
         productSelect.innerHTML = [
