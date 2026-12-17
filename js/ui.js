@@ -2,7 +2,7 @@
  * Gifting Gesture — Shared UI Components, Modals, Cart Sheet, Validation & WhatsApp
  */
 window.GIFTING_UI = (() => {
-  const { PRODUCTS, formatINR, getProductBySlug } = window.GIFTING_DATA;
+  const { formatINR, getProductBySlug } = window.GIFTING_DATA;
   const STORE = window.GIFTING_STORE;
   const CONFIG = window.GIFTING_CONFIG;
 
@@ -20,7 +20,6 @@ window.GIFTING_UI = (() => {
     return `https://wa.me/${cleanNum}?text=${encodeURIComponent(message)}`;
   }
 
-  // Polite toast notification
   let toastTimer = null;
   function showToast(message) {
     let region = document.getElementById('gg-toast-region');
@@ -39,7 +38,6 @@ window.GIFTING_UI = (() => {
     }, 3200);
   }
 
-  // Light-dismiss fallback for browsers without <dialog closedby="any">
   function enableLightDismissFallback(dialog) {
     if (!dialog || 'closedBy' in HTMLDialogElement.prototype) return;
     const isOutside = (e) => {
@@ -55,14 +53,16 @@ window.GIFTING_UI = (() => {
     });
   }
 
-  // Product card markup
   function renderProductCard(product, { showBulkHint = false } = {}) {
     const wishlisted = STORE.isWishlisted(product.id);
     const img = product.images[0];
+    const detailHref = `product.html?slug=${encodeURIComponent(product.slug)}`;
+    const bulkHref = `bulk-order.html?product=${encodeURIComponent(product.slug)}`;
+
     return `
       <article class="product-card" data-product-id="${escapeHtml(product.id)}">
         <div class="product-card__media">
-          <a href="product.html?slug=${encodeURIComponent(product.slug)}" aria-label="View ${escapeHtml(product.name)}">
+          <a href="${detailHref}" aria-label="View ${escapeHtml(product.name)}">
             <img
               class="product-card__img"
               src="${escapeHtml(img.src)}"
@@ -90,8 +90,9 @@ window.GIFTING_UI = (() => {
         <div class="product-card__body">
           <span class="product-card__category">${escapeHtml(product.category)}</span>
           <h3 class="product-card__title">
-            <a href="product.html?slug=${encodeURIComponent(product.slug)}">${escapeHtml(product.name)}</a>
+            <a href="${detailHref}">${escapeHtml(product.name)}</a>
           </h3>
+          <p class="product-card__desc">${escapeHtml(product.shortDesc)}</p>
           <div class="product-card__meta">
             <span class="product-card__price">${formatINR(product.price)}</span>
             ${product.personalisable ? '<span class="product-card__personalisable">Personalisation available</span>' : ''}
@@ -101,9 +102,13 @@ window.GIFTING_UI = (() => {
             <button type="button" class="btn btn--primary btn--sm" data-add-cart="${escapeHtml(product.id)}">
               Add to Cart
             </button>
-            <button type="button" class="btn btn--secondary btn--sm" data-quick-view="${escapeHtml(product.slug)}">
-              Quick View
-            </button>
+            <a href="${detailHref}" class="btn btn--secondary btn--sm">
+              View Details
+            </a>
+          </div>
+          <div class="product-card__sublinks">
+            <button type="button" class="card-sublink" data-quick-view="${escapeHtml(product.slug)}">Quick View</button>
+            <a href="${bulkHref}" class="card-sublink">Bulk Enquiry →</a>
           </div>
         </div>
       </article>
@@ -128,7 +133,6 @@ window.GIFTING_UI = (() => {
 
     const wrapper = document.createElement('div');
     wrapper.innerHTML = `
-      <!-- Mobile Navigation Drawer -->
       <dialog id="gg-nav-drawer" class="nav-drawer" closedby="any" aria-label="Mobile navigation">
         <div class="nav-drawer__header">
           <span class="brand-logo__name">Gifting Gesture</span>
@@ -159,7 +163,6 @@ window.GIFTING_UI = (() => {
         </div>
       </dialog>
 
-      <!-- Search Modal -->
       <dialog id="gg-search-dialog" class="modal-dialog" closedby="any" aria-labelledby="gg-search-title">
         <div class="modal-header">
           <h1 id="gg-search-title" class="modal-title">Search Gift Hampers</h1>
@@ -190,7 +193,6 @@ window.GIFTING_UI = (() => {
         </div>
       </dialog>
 
-      <!-- Quick View Modal -->
       <dialog id="gg-quickview-dialog" class="modal-dialog" closedby="any" aria-labelledby="gg-qv-title">
         <div class="modal-header">
           <h1 id="gg-qv-title" class="modal-title">Hamper Preview</h1>
@@ -201,7 +203,6 @@ window.GIFTING_UI = (() => {
         <div id="gg-qv-body" class="modal-body"></div>
       </dialog>
 
-      <!-- Wishlist Modal -->
       <dialog id="gg-wishlist-dialog" class="modal-dialog modal-dialog--narrow" closedby="any" aria-labelledby="gg-wish-title">
         <div class="modal-header">
           <h1 id="gg-wish-title" class="modal-title">Saved Wishlist</h1>
@@ -212,10 +213,9 @@ window.GIFTING_UI = (() => {
         <div id="gg-wish-body" class="modal-body"></div>
       </dialog>
 
-      <!-- Account / Order Requests Modal -->
       <dialog id="gg-account-dialog" class="modal-dialog modal-dialog--narrow" closedby="any" aria-labelledby="gg-acc-title">
         <div class="modal-header">
-          <h1 id="gg-acc-title" class="modal-title">Guest Account &amp; Saved Requests</h1>
+          <h1 id="gg-acc-title" class="modal-title">Guest Bag &amp; Saved Requests</h1>
           <button type="button" class="icon-btn" data-close-dialog="gg-account-dialog" aria-label="Close account panel" autofocus>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
           </button>
@@ -223,7 +223,6 @@ window.GIFTING_UI = (() => {
         <div id="gg-acc-body" class="modal-body"></div>
       </dialog>
 
-      <!-- Slide-over Shopping Bag Sheet -->
       <dialog id="gg-cart-sheet" class="sheet-dialog" closedby="any" aria-labelledby="gg-cart-sheet-title">
         <div class="modal-header">
           <h1 id="gg-cart-sheet-title" class="modal-title">Your Shopping Bag</h1>
@@ -236,8 +235,6 @@ window.GIFTING_UI = (() => {
       </dialog>
     `;
     document.body.appendChild(wrapper);
-
-    // Register light-dismiss fallbacks for Safari
     wrapper.querySelectorAll('dialog[closedby="any"]').forEach(enableLightDismissFallback);
   }
 
@@ -284,6 +281,10 @@ window.GIFTING_UI = (() => {
     const title = document.getElementById('gg-qv-title');
     if (!product || !dialog || !body) return;
 
+    const waUrl = buildWhatsAppUrl(
+      `Hello Gifting Gesture, I would like to enquire about ${product.name} (${formatINR(product.price)}).`
+    );
+
     title.textContent = product.name;
     body.innerHTML = `
       <div class="quick-view-grid">
@@ -291,7 +292,7 @@ window.GIFTING_UI = (() => {
         <div style="display: grid; gap: 0.9rem;">
           <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
             <span class="badge badge--sage">${escapeHtml(product.category)}</span>
-            ${product.personalisable ? '<span class="badge badge--gold">Personalisation Available</span>' : ''}
+            ${product.personalisable ? '<span class="badge badge--gold">Optional Personalisation</span>' : ''}
           </div>
           <p class="pdp-price">${formatINR(product.price)}</p>
           <p style="color: var(--charcoal-soft);">${escapeHtml(product.description)}</p>
@@ -307,11 +308,12 @@ window.GIFTING_UI = (() => {
               Add to Cart — ${formatINR(product.price)}
             </button>
             <a href="product.html?slug=${encodeURIComponent(product.slug)}" class="btn btn--secondary">
-              Personalise &amp; Full Details
+              View Full Details
             </a>
           </div>
-          <div>
-            <a href="bulk-order.html?product=${encodeURIComponent(product.slug)}" class="text-link">Need 25+ hampers? Request Bulk Quote →</a>
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+            <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="text-link">WhatsApp Enquiry ↗</a>
+            <a href="bulk-order.html?product=${encodeURIComponent(product.slug)}" class="text-link">Bulk Order Enquiry →</a>
           </div>
         </div>
       </div>
@@ -355,6 +357,21 @@ window.GIFTING_UI = (() => {
           .join('')}
       </div>
     `;
+  }
+
+  function buildCartWhatsAppMessage(cart, subtotal) {
+    const lines = cart.map((i) => {
+      const cust = i.personalisation
+        ? ` [${[i.personalisation.names, i.personalisation.occasion, i.personalisation.color, i.personalisation.message].filter(Boolean).join(', ')}]`
+        : '';
+      return `• ${i.name} × ${i.quantity} (${formatINR(i.price * i.quantity)})${cust}`;
+    });
+    return [
+      'Hello Gifting Gesture, I would like to enquire / order the following hampers:',
+      ...lines,
+      `Estimated Subtotal: ${formatINR(subtotal)}`,
+      'Please confirm availability and delivery charges.'
+    ].join('\n');
   }
 
   function renderCartSheet() {
@@ -418,15 +435,18 @@ window.GIFTING_UI = (() => {
 
     const subtotal = STORE.getCartSubtotal();
     const totalQty = STORE.getCartCount();
+    const cartWaUrl = buildWhatsAppUrl(buildCartWhatsAppMessage(cart, subtotal));
+
     footer.innerHTML = `
       <div class="summary-row summary-row--total" style="border-top: none; padding-block-start: 0;">
         <span>Subtotal (${totalQty} ${totalQty === 1 ? 'hamper' : 'hampers'})</span>
         <span>${formatINR(subtotal)}</span>
       </div>
-      <p class="field__hint">Free Bengaluru delivery on orders above ${formatINR(CONFIG.serviceableRegions.freeShippingThreshold)}.</p>
+      <p class="field__hint">Delivery from Nimbahera, Rajasthan — free above ${formatINR(CONFIG.serviceableRegions.freeShippingThreshold)}.</p>
       <div style="display: grid; gap: 0.55rem;">
         <a href="checkout.html" class="btn btn--primary btn--full">Proceed to Checkout</a>
-        <a href="cart.html" class="btn btn--secondary btn--full">View Full Bag &amp; Bulk Options</a>
+        <a href="cart.html" class="btn btn--secondary btn--full">View Full Shopping Bag</a>
+        <a href="${cartWaUrl}" target="_blank" rel="noopener noreferrer" class="text-link" style="justify-self: center;">Send Bag via WhatsApp ↗</a>
       </div>
     `;
   }
@@ -438,7 +458,7 @@ window.GIFTING_UI = (() => {
     body.innerHTML = `
       <div style="display: grid; gap: 1rem;">
         <div class="notice notice--info">
-          <strong>Guest Checkout Active:</strong> No account password is required to browse, personalise, or submit a bulk enquiry. Customer login &amp; order tracking portal will connect once backend authentication is enabled.
+          <strong>Guest Checkout Active:</strong> No account login is required to browse, personalise, or send an order request. Customer accounts will be available once backend authentication is connected.
         </div>
         <div>
           <h2 style="font-size: 1.1rem; margin-block-end: 0.5rem;">Quick Shortcuts</h2>
@@ -451,14 +471,14 @@ window.GIFTING_UI = (() => {
         ${
           drafts.length
             ? `<div>
-                <h2 style="font-size: 1.1rem; margin-block-end: 0.5rem;">Recent Saved Order Requests (This Browser)</h2>
+                <h2 style="font-size: 1.1rem; margin-block-end: 0.5rem;">Prepared Order Requests (This Browser)</h2>
                 <ul style="display: grid; gap: 0.5rem;">
                   ${drafts
                     .slice(0, 3)
                     .map(
                       (d) => `<li class="pdp-box" style="padding: 0.75rem 1rem;">
                         <strong>${escapeHtml(d.referenceId)}</strong> &middot; ${formatINR(d.total)} (${d.itemCount} items)<br>
-                        <span class="field__hint">Status: Pending Payment Gateway / WhatsApp Confirmation</span>
+                        <span class="field__hint">Prepared for WhatsApp / manual confirmation</span>
                       </li>`
                     )
                     .join('')}
@@ -497,7 +517,7 @@ window.GIFTING_UI = (() => {
             <span>Get order assistance</span><span aria-hidden="true">↗</span>
           </a>
         </div>
-        <p class="field__hint" style="margin-block-start: 0.65rem;">Configurable number in <code>js/config.js</code></p>
+        <p class="field__hint" style="margin-block-start: 0.65rem;">${escapeHtml(CONFIG.businessLocation)} &middot; ${escapeHtml(CONFIG.whatsappDisplay)}</p>
       </div>
       <button type="button" id="gg-wa-toggle" class="whatsapp-fab" aria-expanded="false" aria-controls="gg-wa-popover">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -515,13 +535,13 @@ window.GIFTING_UI = (() => {
     const updateLinks = () => {
       const slugParam = new URLSearchParams(window.location.search).get('slug');
       const activeProduct = slugParam ? getProductBySlug(slugParam) : null;
-      const productLabel = activeProduct ? activeProduct.name : 'your gift hampers';
+      const productLabel = activeProduct ? `${activeProduct.name} (${formatINR(activeProduct.price)})` : 'your gift hampers';
 
       const intents = {
         product: `Hello Gifting Gesture, I would like to ask about ${productLabel}.`,
         bulk: `Hello Gifting Gesture, I would like bulk pricing details for an upcoming occasion.`,
         personalisation: `Hello Gifting Gesture, I would like to discuss name tags, custom messages, and ribbon colours for ${productLabel}.`,
-        assistance: `Hello Gifting Gesture, I need assistance with my gifting order or delivery in Karnataka.`
+        assistance: `Hello Gifting Gesture, I need assistance with an order or delivery from Nimbahera, Rajasthan.`
       };
       popover.querySelectorAll('[data-wa-intent]').forEach((link) => {
         link.href = buildWhatsAppUrl(intents[link.dataset.waIntent] || intents.assistance);
@@ -542,7 +562,6 @@ window.GIFTING_UI = (() => {
     });
   }
 
-  // Accessible form validation sync (Modern Web Guidance :user-invalid + aria-invalid)
   function initFormValidation() {
     const linkError = (el, shown) => {
       const errorId = el.dataset.error;
@@ -644,7 +663,6 @@ window.GIFTING_UI = (() => {
   }
 
   function wireGlobalEvents() {
-    // Sticky header shadow
     const header = document.querySelector('.site-header');
     if (header) {
       const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 12);
@@ -652,7 +670,6 @@ window.GIFTING_UI = (() => {
       onScroll();
     }
 
-    // Mobile drawer
     const navOpenBtn = document.getElementById('nav-open-btn');
     const navDrawer = document.getElementById('gg-nav-drawer');
     const navCloseBtn = document.getElementById('gg-nav-close');
@@ -667,7 +684,6 @@ window.GIFTING_UI = (() => {
       navCloseBtn?.addEventListener('click', () => navDrawer.close());
     }
 
-    // Header Icon Triggers
     document.querySelectorAll('[data-open-search]').forEach((btn) =>
       btn.addEventListener('click', () => {
         renderSearchResults(document.getElementById('gg-search-input')?.value || '');
@@ -696,12 +712,10 @@ window.GIFTING_UI = (() => {
       })
     );
 
-    // Search Input & Presets
     const searchInput = document.getElementById('gg-search-input');
     searchInput?.addEventListener('input', (e) => renderSearchResults(e.target.value));
     document.getElementById('gg-search-form')?.addEventListener('submit', (e) => e.preventDefault());
 
-    // Delegated click handlers across document
     document.addEventListener('click', (e) => {
       const closeTarget = e.target.closest('[data-close-dialog]');
       if (closeTarget) {
@@ -783,6 +797,7 @@ window.GIFTING_UI = (() => {
     init,
     escapeHtml,
     buildWhatsAppUrl,
+    buildCartWhatsAppMessage,
     showToast,
     renderProductCard,
     openQuickView,

@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Checkout | Gifting Gesture</title>
-  <meta name="description" content="Complete your shipping details and review your Gifting Gesture order summary. Payment gateway integration ready for Razorpay.">
-  <link rel="canonical" href="https://www.giftinggesture.in/checkout.html">
+  <meta name="description" content="Complete your delivery details and send your Gifting Gesture order request via WhatsApp. Razorpay integration pending backend setup.">
+  <link rel="canonical" href="https://arviind-patidar.github.io/gg/checkout.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Playfair+Display:ital,wght@0,400..700;1,400..600&display=swap" rel="stylesheet">
@@ -63,7 +63,7 @@
           <ol><li><a href="index.html">Home</a></li><li><a href="cart.html">Shopping Bag</a></li><li aria-current="page">Checkout</li></ol>
         </nav>
         <h1 class="page-banner__title">Checkout &amp; Delivery Details</h1>
-        <p class="section-subtitle">Enter your delivery details in Bengaluru, Karnataka, or pan-India. Ready for Razorpay backend integration.</p>
+        <p class="section-subtitle">Enter your delivery details for Nimbahera, Chittorgarh, or supported pan-India locations, then send your order request via WhatsApp.</p>
       </div>
     </section>
 
@@ -75,7 +75,7 @@
               <legend>1. Customer Contact Details</legend>
               <div class="form-grid form-grid--2" style="margin-block-start: 0.75rem;">
                 <div class="field">
-                  <label for="co-name" class="field__label">Full Name <span class="field__req" aria-hidden="true">*</span></label>
+                  <label for="co-name" class="field__label">Customer Name <span class="field__req" aria-hidden="true">*</span></label>
                   <input type="text" id="co-name" name="name" class="field__control" autocomplete="name" required data-error="co-name-err">
                   <div id="co-name-err" class="field__error">Please enter your full name.</div>
                 </div>
@@ -88,56 +88,55 @@
               </div>
               <div class="field" style="margin-block-start: 1rem;">
                 <label for="co-email" class="field__label">Email Address <span class="field__req" aria-hidden="true">*</span></label>
-                <span id="co-email-hint" class="field__hint">For order confirmation and invoice</span>
+                <span id="co-email-hint" class="field__hint">For order request details and invoice</span>
                 <input type="email" id="co-email" name="email" class="field__control" autocomplete="email" required aria-describedby="co-email-hint" data-error="co-email-err">
                 <div id="co-email-err" class="field__error">Enter an email address in the format you@example.com.</div>
               </div>
             </fieldset>
 
             <fieldset class="form-fieldset">
-              <legend>2. Shipping Address</legend>
+              <legend>2. Delivery Address</legend>
               <div class="form-grid" style="margin-block-start: 0.75rem;">
                 <div class="field">
-                  <label for="co-address" class="field__label">Street Address, Apartment / Landmark <span class="field__req" aria-hidden="true">*</span></label>
-                  <textarea id="co-address" name="address" class="field__control" rows="3" autocomplete="street-address" required data-error="co-addr-err"></textarea>
+                  <label for="co-address" class="field__label">Delivery Address <span class="field__req" aria-hidden="true">*</span></label>
+                  <textarea id="co-address" name="address" class="field__control" rows="3" autocomplete="street-address" required data-error="co-addr-err" placeholder="House / flat number, street, landmark"></textarea>
                   <div id="co-addr-err" class="field__error">Please enter your complete delivery address.</div>
                 </div>
                 <div class="form-grid form-grid--2">
                   <div class="field">
-                    <label for="co-city" class="field__label">City <span class="field__req" aria-hidden="true">*</span></label>
-                    <input type="text" id="co-city" name="city" class="field__control" autocomplete="address-level2" value="Bengaluru" required data-error="co-city-err">
-                    <div id="co-city-err" class="field__error">Please enter your delivery city.</div>
+                    <label for="co-city" class="field__label">City / Town <span class="field__req" aria-hidden="true">*</span></label>
+                    <input type="text" id="co-city" name="city" class="field__control" autocomplete="address-level2" placeholder="e.g. Nimbahera, Chittorgarh" required data-error="co-city-err">
+                    <div id="co-city-err" class="field__error">Please enter your delivery city or town.</div>
                   </div>
                   <div class="field">
                     <label for="co-state" class="field__label">State <span class="field__req" aria-hidden="true">*</span></label>
-                    <input type="text" id="co-state" name="state" class="field__control" autocomplete="address-level1" value="Karnataka" required data-error="co-state-err">
+                    <input type="text" id="co-state" name="state" class="field__control" autocomplete="address-level1" placeholder="e.g. Rajasthan" required data-error="co-state-err">
                     <div id="co-state-err" class="field__error">Please enter your state.</div>
                   </div>
                 </div>
                 <div class="form-grid form-grid--2">
                   <div class="field">
-                    <label for="co-pin" class="field__label">PIN Code <span class="field__req" aria-hidden="true">*</span></label>
-                    <input type="text" id="co-pin" name="pincode" class="field__control" autocomplete="postal-code" inputmode="numeric" pattern="\d{6}" maxlength="6" required data-error="co-pin-err" placeholder="560038">
-                    <div id="co-pin-err" class="field__error">Please enter a valid 6-digit PIN code.</div>
+                    <label for="co-pin" class="field__label">Pincode <span class="field__req" aria-hidden="true">*</span></label>
+                    <input type="text" id="co-pin" name="pincode" class="field__control" autocomplete="postal-code" inputmode="numeric" pattern="\d{6}" maxlength="6" required data-error="co-pin-err" placeholder="312601">
+                    <div id="co-pin-err" class="field__error">Please enter a valid 6-digit pincode.</div>
                   </div>
                   <div class="field">
-                    <label for="co-notes" class="field__label">Delivery Instructions (Optional)</label>
-                    <input type="text" id="co-notes" name="notes" class="field__control" placeholder="Preferred delivery slot or recipient note">
+                    <label for="co-notes" class="field__label">Additional Delivery Instructions</label>
+                    <input type="text" id="co-notes" name="notes" class="field__control" placeholder="Preferred date, timing, or recipient note">
                   </div>
                 </div>
               </div>
             </fieldset>
 
             <fieldset class="form-fieldset">
-              <legend>3. Payment Gateway Architecture (Razorpay Ready)</legend>
+              <legend>3. Order Request &amp; Payment Status</legend>
               <div class="notice notice--info" style="margin-block-start: 0.75rem; display: grid; gap: 0.45rem;">
-                <strong>Payment Gateway Integration Pending Backend Credentials</strong>
-                <p>This static frontend does not simulate or fake card/UPI payments. Once your Razorpay merchant account (<code>key_id</code> + <code>key_secret</code>) and server endpoint (<code>/api/create-razorpay-order</code>) are connected, the submit action below invokes Razorpay Checkout directly.</p>
-                <p>Until then, submitting prepares a verified <strong>Order Request Summary</strong> that you can send immediately via WhatsApp.</p>
+                <strong>Online Payment Gateway Not Yet Configured</strong>
+                <p>Razorpay checkout is not active yet because a secure backend order endpoint is not connected. Submitting below prepares your complete order request and opens WhatsApp (<strong>9057548892</strong>) so our team can confirm stock, delivery charges, and payment directly with you.</p>
               </div>
             </fieldset>
 
-            <button type="submit" class="btn btn--primary">Save Order Request &amp; Continue</button>
+            <button type="submit" class="btn btn--primary">Prepare &amp; Send Order via WhatsApp</button>
           </form>
 
           <div id="checkout-result" style="margin-block-start: 1.5rem;" hidden aria-live="polite"></div>
@@ -151,7 +150,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div><p class="footer-brand__name">Gifting Gesture</p><p class="footer-brand__tagline">A Thoughtful Way to Celebrate.</p><p class="footer-brand__desc">Curated wedding return gifts and occasion hampers from ₹200–₹2,000 in Bengaluru and Karnataka.</p></div>
+        <div><p class="footer-brand__name">Gifting Gesture</p><p class="footer-brand__tagline">A Thoughtful Way to Celebrate.</p><p class="footer-brand__desc">Curated wedding return gifts and occasion hampers from ₹200–₹2,000 in Nimbahera, Rajasthan.</p></div>
         <div><h2 class="footer-heading">Shop Categories</h2><ul class="footer-links"><li><a href="wedding-gifts.html">Wedding Gifts</a></li><li><a href="return-gifts.html">Wedding Return Gifts</a></li><li><a href="festival-gifts.html">Festival Gifts</a></li><li><a href="personalised-hampers.html">Personalised Hampers</a></li><li><a href="corporate-gifting.html">Corporate Gifting</a></li></ul></div>
         <div><h2 class="footer-heading">Wedding &amp; Bulk</h2><ul class="footer-links"><li><a href="bulk-order.html">Bulk Order Enquiry</a></li><li><a href="about.html">About Gifting Gesture</a></li><li><a href="cart.html">Shopping Bag</a></li><li><a href="checkout.html">Checkout</a></li></ul></div>
         <div><h2 class="footer-heading">Contact &amp; Connect</h2><ul class="footer-links"><li>Nimbahera, Rajasthan (Serviceable across India)</li><li><a href="mailto:hello@giftinggesture.in">hello@giftinggesture.in</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="tel:+919057548892">9057548892</a></li><li><a href="https://wa.me/919057548892?text=Hello%20Gifting%20Gesture%2C%20I%20would%20like%20assistance%20with%20a%20gift%20hamper." target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li></ul></div>

@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
-Disallow: /cart.html
-Disallow: /checkout.html
+Disallow: /gg/cart.html
+Disallow: /gg/checkout.html
 
-Sitemap: https://www.giftinggesture.in/sitemap.xml
+Sitemap: https://arviind-patidar.github.io/gg/sitemap.xml

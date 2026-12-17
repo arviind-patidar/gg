@@ -1,40 +1,41 @@
 /**
  * Gifting Gesture — Global Site Configuration
  * --------------------------------------------------------------------------
- * Centralize business contact details, configurable WhatsApp number,
- * serviceable Karnataka pin-code ranges, and payment gateway readiness flags.
- * Update placeholder values before going live on Hostinger.
+ * Centralize business identity, WhatsApp / contact details, Rajasthan &
+ * pan-India delivery settings, and payment integration readiness flags.
  */
 window.GIFTING_CONFIG = {
   brandName: 'Gifting Gesture',
   tagline: 'A Thoughtful Way to Celebrate.',
-  domainPlaceholder: 'https://www.giftinggesture.in', // Replace with live domain before deployment
+  siteBaseUrl: 'https://arviind-patidar.github.io/gg',
   currencySymbol: '₹',
   currencyCode: 'INR',
 
-  // Configurable WhatsApp support number (E.164 digits without '+' or spaces)
+  // Business Contact & WhatsApp Configuration
   whatsappNumber: '919057548892',
   whatsappDisplay: '9057548892',
   supportEmail: 'hello@giftinggesture.in',
-  studioAddress: 'Nimbahera, Rajasthan (Serviceable across India)',
+  businessLocation: 'Nimbahera, Rajasthan, India',
+  serviceAreaSummary: 'Nimbahera, Chittorgarh & nearby markets, with pan-India delivery where operationally supported.',
   workingHours: 'Monday – Saturday, 10:00 AM – 7:00 PM IST',
 
-  // Payment Gateway Integration Readiness
+  // Payment Gateway Integration Readiness (Not yet configured)
   paymentGateway: {
     provider: 'Razorpay',
-    configured: false, // Set true once backend order-creation endpoint & key_id are connected
-    orderEndpointPlaceholder: '/api/create-razorpay-order',
-    publicKeyPlaceholder: 'rzp_live_PLACEHOLDER_KEY'
+    configured: false,
+    orderEndpointPlaceholder: '/api/create-razorpay-order'
   },
 
-  // Bulk Enquiry CRM / Webhook Integration Readiness
+  // Bulk Enquiry Backend / CRM Readiness (Not yet configured)
   bulkEnquiryEndpointPlaceholder: '/api/bulk-enquiry',
 
-  // Bengaluru & Karnataka Delivery Intelligence (560xxx = Bengaluru, 56-59xxxx = Karnataka)
+  // Delivery & Pricing Configuration
   serviceableRegions: {
-    bengaluruPrefix: '560',
-    karnatakaPrefixes: ['56', '57', '58', '59'],
+    localNimbaheraPrefix: '3126',
+    chittorgarhPrefix: '312',
+    rajasthanPrefixes: ['30', '31', '32', '33', '34'],
     freeShippingThreshold: 1499,
-    standardShippingFee: 99
+    standardShippingFee: 99,
+    taxNote: 'Applicable taxes included in listed price (GST breakup provided on bulk/business invoices).'
   }
 };

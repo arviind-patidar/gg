@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bulk Wedding Return Gifts &amp; Corporate Enquiry | Gifting Gesture</title>
-  <meta name="description" content="Request a bulk gifting quote in Bangalore and Karnataka for 25 to 1,000+ hampers. Wedding return gifts, Haldi/Mehendi favours, Diwali boxes, and corporate kits.">
-  <link rel="canonical" href="https://www.giftinggesture.in/bulk-order.html">
+  <title>Bulk Wedding Return Gifts &amp; Event Gifting Enquiry | Gifting Gesture</title>
+  <meta name="description" content="Request a bulk wedding gift or festive hamper quote from Gifting Gesture, Nimbahera, Rajasthan. Individual orders, small enquiries (10–49), and customised bulk orders (50+).">
+  <link rel="canonical" href="https://arviind-patidar.github.io/gg/bulk-order.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Bulk Order Enquiry | Gifting Gesture">
-  <meta property="og:description" content="Custom packaging, personalised tags, and flexible budgets from ₹200–₹2,000 for 50 to 1,000+ guests.">
-  <meta property="og:url" content="https://www.giftinggesture.in/bulk-order.html">
-  <meta property="og:image" content="https://www.giftinggesture.in/assets/images/hero/bulk-wedding-banner.webp">
+  <meta property="og:description" content="Custom packaging, personalised tags, and flexible budgets from ₹200–₹2,000 for individual, small, and bulk gifting.">
+  <meta property="og:url" content="https://arviind-patidar.github.io/gg/bulk-order.html">
+  <meta property="og:image" content="https://arviind-patidar.github.io/gg/assets/images/hero/bulk-wedding-banner.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Playfair+Display:ital,wght@0,400..700;1,400..600&display=swap" rel="stylesheet">
@@ -23,8 +23,8 @@
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.giftinggesture.in/" },
-      { "@type": "ListItem", "position": 2, "name": "Bulk Order Enquiry", "item": "https://www.giftinggesture.in/bulk-order.html" }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://arviind-patidar.github.io/gg/" },
+      { "@type": "ListItem", "position": 2, "name": "Bulk Order Enquiry", "item": "https://arviind-patidar.github.io/gg/bulk-order.html" }
     ]
   }
   </script>
@@ -79,9 +79,9 @@
         </nav>
         <div class="page-banner__inner page-banner__inner--split" style="margin-block-start: 0.75rem;">
           <div>
-            <span class="eyebrow">50 to 1,000+ Guests · Weddings, Festivals &amp; Corporate</span>
+            <span class="eyebrow">Individual · Small Quantity (10–49) · Custom Bulk (50+)</span>
             <h1 class="page-banner__title">Bulk Order Enquiry</h1>
-            <p class="section-subtitle">Share your occasion, guest count, and preferred per-hamper budget. We will respond with curated options, packaging samples, and tiered pricing.</p>
+            <p class="section-subtitle">Share your occasion, quantity, and per-hamper budget (₹200–₹2,000). Submit to generate a complete WhatsApp enquiry directly to our team at 9057548892.</p>
           </div>
           <div class="page-banner__media">
             <img src="assets/images/hero/bulk-wedding-banner.webp" alt="Bulk wedding return gift hampers arranged for guest distribution" width="1120" height="700" fetchpriority="high">
@@ -95,7 +95,7 @@
         <div>
           <form id="bulk-enquiry-form" class="form-grid gg-validated-form" novalidate>
             <fieldset class="form-fieldset">
-              <legend>Your Contact Details</legend>
+              <legend>1. Your Contact Details</legend>
               <div class="form-grid form-grid--2" style="margin-block-start: 0.75rem;">
                 <div class="field">
                   <label for="bulk-name" class="field__label">Customer Name <span class="field__req" aria-hidden="true">*</span></label>
@@ -118,18 +118,21 @@
             </fieldset>
 
             <fieldset class="form-fieldset">
-              <legend>Event &amp; Budget Requirements</legend>
+              <legend>2. Occasion, Quantity &amp; Budget</legend>
               <div class="form-grid form-grid--2" style="margin-block-start: 0.75rem;">
                 <div class="field">
                   <label for="bulk-occasion" class="field__label">Occasion <span class="field__req" aria-hidden="true">*</span></label>
                   <select id="bulk-occasion" name="occasion" class="field__control" required data-error="bulk-occ-err">
                     <option value="">Select occasion</option>
                     <option value="Wedding">Wedding</option>
+                    <option value="Marriage Return Gifts">Marriage Return Gifts</option>
                     <option value="Engagement">Engagement</option>
                     <option value="Haldi">Haldi</option>
                     <option value="Mehendi">Mehendi</option>
                     <option value="Diwali">Diwali</option>
+                    <option value="Rakhi">Rakhi</option>
                     <option value="Corporate">Corporate</option>
+                    <option value="Birthday">Birthday</option>
                     <option value="Other">Other</option>
                   </select>
                   <div id="bulk-occ-err" class="field__error">Please choose an occasion.</div>
@@ -137,23 +140,30 @@
 
                 <div class="field">
                   <label for="bulk-qty" class="field__label">Expected Quantity <span class="field__req" aria-hidden="true">*</span></label>
-                  <span id="bulk-qty-hint" class="field__hint">Minimum 10 hampers for bulk quotes</span>
-                  <input type="number" id="bulk-qty" name="quantity" class="field__control" min="10" max="10000" placeholder="e.g. 150" required aria-describedby="bulk-qty-hint" data-error="bulk-qty-err">
-                  <div id="bulk-qty-err" class="field__error">Please enter an expected quantity of at least 10.</div>
+                  <span id="bulk-qty-tier" class="field__hint">1–9: Individual · 10–49: Small quantity · 50+: Customised bulk</span>
+                  <input type="number" id="bulk-qty" name="quantity" class="field__control" min="1" max="10000" placeholder="e.g. 25 or 150" required aria-describedby="bulk-qty-tier" data-error="bulk-qty-err">
+                  <div id="bulk-qty-err" class="field__error">Please enter an expected quantity of 1 or more.</div>
                 </div>
               </div>
 
-              <div class="field" style="margin-block-start: 1rem;">
-                <label for="bulk-budget" class="field__label">Budget Per Hamper <span class="field__req" aria-hidden="true">*</span></label>
-                <select id="bulk-budget" name="budget" class="field__control" required data-error="bulk-budget-err">
-                  <option value="">Select budget range</option>
-                  <option value="₹200–₹399">₹200–₹399</option>
-                  <option value="₹400–₹699">₹400–₹699</option>
-                  <option value="₹700–₹999">₹700–₹999</option>
-                  <option value="₹1,000–₹1,499">₹1,000–₹1,499</option>
-                  <option value="₹1,500–₹2,000">₹1,500–₹2,000</option>
-                </select>
-                <div id="bulk-budget-err" class="field__error">Please select your target budget per hamper.</div>
+              <div class="form-grid form-grid--2" style="margin-block-start: 1rem;">
+                <div class="field">
+                  <label for="bulk-budget" class="field__label">Budget Per Hamper <span class="field__req" aria-hidden="true">*</span></label>
+                  <select id="bulk-budget" name="budget" class="field__control" required data-error="bulk-budget-err">
+                    <option value="">Select budget range</option>
+                    <option value="₹200–₹399">₹200–₹399</option>
+                    <option value="₹400–₹699">₹400–₹699</option>
+                    <option value="₹700–₹999">₹700–₹999</option>
+                    <option value="₹1,000–₹1,499">₹1,000–₹1,499</option>
+                    <option value="₹1,500–₹2,000">₹1,500–₹2,000</option>
+                  </select>
+                  <div id="bulk-budget-err" class="field__error">Please select your target budget per hamper.</div>
+                </div>
+
+                <div class="field">
+                  <label for="bulk-product" class="field__label">Preferred Product</label>
+                  <select id="bulk-product" name="preferredProduct" class="field__control"></select>
+                </div>
               </div>
 
               <div class="form-grid form-grid--2" style="margin-block-start: 1rem;">
@@ -164,15 +174,15 @@
                 </div>
 
                 <div class="field">
-                  <label for="bulk-city" class="field__label">Delivery City <span class="field__req" aria-hidden="true">*</span></label>
-                  <input type="text" id="bulk-city" name="city" class="field__control" autocomplete="address-level2" placeholder="e.g. Bengaluru, Mysuru" required data-error="bulk-city-err">
-                  <div id="bulk-city-err" class="field__error">Please enter the delivery city.</div>
+                  <label for="bulk-city" class="field__label">Delivery Location <span class="field__req" aria-hidden="true">*</span></label>
+                  <input type="text" id="bulk-city" name="city" class="field__control" autocomplete="address-level2" placeholder="e.g. Nimbahera, Chittorgarh, Udaipur" required data-error="bulk-city-err">
+                  <div id="bulk-city-err" class="field__error">Please enter your delivery location.</div>
                 </div>
               </div>
             </fieldset>
 
             <fieldset class="form-fieldset">
-              <legend>Personalisation &amp; Additional Notes</legend>
+              <legend>3. Personalisation &amp; Additional Notes</legend>
               <div class="form-grid" style="margin-block-start: 0.75rem;">
                 <div class="field">
                   <label for="bulk-personalisation" class="field__label">Personalisation Requirements <span class="field__req" aria-hidden="true">*</span></label>
@@ -188,27 +198,27 @@
 
                 <div class="field">
                   <label for="bulk-message" class="field__label">Additional Message</label>
-                  <textarea id="bulk-message" name="message" class="field__control" rows="3" placeholder="Share preferred hamper styles, venue area in Bengaluru/Karnataka, or sample request..."></textarea>
+                  <textarea id="bulk-message" name="message" class="field__control" rows="3" placeholder="Share preferred hamper styles, venue area, or any questions..."></textarea>
                 </div>
               </div>
             </fieldset>
 
-            <button type="submit" class="btn btn--primary">Submit Bulk Enquiry</button>
+            <button type="submit" class="btn btn--primary">Send Bulk Enquiry on WhatsApp</button>
           </form>
 
           <div id="bulk-enquiry-result" hidden aria-live="polite"></div>
         </div>
 
-        <aside class="summary-card" aria-label="Bulk gifting benefits">
-          <h2 style="font-size: 1.35rem;">Bulk Gifting Highlights</h2>
+        <aside class="summary-card" aria-label="Order quantity tiers and support">
+          <h2 style="font-size: 1.35rem;">Order Tiers Supported</h2>
           <ul class="pdp-included-list">
-            <li><span aria-hidden="true">✓</span><span><strong>₹200–₹2,000 Tiers:</strong> Transparent per-hamper quotes with zero hidden assembly fees.</span></li>
-            <li><span aria-hidden="true">✓</span><span><strong>Custom Name &amp; Monogram Tags:</strong> Complementary digital proof before printing.</span></li>
-            <li><span aria-hidden="true">✓</span><span><strong>Bengaluru &amp; Karnataka Dispatch:</strong> Direct delivery to homes, offices, and choultry/hotel venues.</span></li>
-            <li><span aria-hidden="true">✓</span><span><strong>Mix &amp; Match Tiers:</strong> Combine ₹249 guest favours with ₹999/₹1,499 close-family hampers.</span></li>
+            <li><span aria-hidden="true">✓</span><span><strong>1–9 Pieces:</strong> Individual orders — buy online or send via WhatsApp.</span></li>
+            <li><span aria-hidden="true">✓</span><span><strong>10–49 Pieces:</strong> Small quantity enquiries — custom tags &amp; flexible combinations.</span></li>
+            <li><span aria-hidden="true">✓</span><span><strong>50+ Pieces:</strong> Customised bulk orders — bespoke sleeves, ribbons &amp; tiered wedding pricing.</span></li>
+            <li><span aria-hidden="true">✓</span><span><strong>Service Area:</strong> Nimbahera, Chittorgarh &amp; nearby cities, plus pan-India routes where supported.</span></li>
           </ul>
           <div class="notice notice--info">
-            Prefer talking directly? Submit this form to generate an instant WhatsApp summary or tap the WhatsApp button below anytime.
+            Submitting prepares your complete WhatsApp message to <strong>9057548892</strong> and provides an email fallback (<code>hello@giftinggesture.in</code>).
           </div>
         </aside>
       </div>
@@ -218,7 +228,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div><p class="footer-brand__name">Gifting Gesture</p><p class="footer-brand__tagline">A Thoughtful Way to Celebrate.</p><p class="footer-brand__desc">Curated wedding return gifts and occasion hampers from ₹200–₹2,000 in Bengaluru and Karnataka.</p></div>
+        <div><p class="footer-brand__name">Gifting Gesture</p><p class="footer-brand__tagline">A Thoughtful Way to Celebrate.</p><p class="footer-brand__desc">Curated wedding return gifts and occasion hampers from ₹200–₹2,000 in Nimbahera, Rajasthan.</p></div>
         <div><h2 class="footer-heading">Shop Categories</h2><ul class="footer-links"><li><a href="wedding-gifts.html">Wedding Gifts</a></li><li><a href="return-gifts.html">Wedding Return Gifts</a></li><li><a href="festival-gifts.html">Festival Gifts</a></li><li><a href="personalised-hampers.html">Personalised Hampers</a></li><li><a href="corporate-gifting.html">Corporate Gifting</a></li></ul></div>
         <div><h2 class="footer-heading">Wedding &amp; Bulk</h2><ul class="footer-links"><li><a href="bulk-order.html">Bulk Order Enquiry</a></li><li><a href="about.html">About Gifting Gesture</a></li><li><a href="cart.html">Shopping Bag</a></li><li><a href="checkout.html">Checkout</a></li></ul></div>
         <div><h2 class="footer-heading">Contact &amp; Connect</h2><ul class="footer-links"><li>Nimbahera, Rajasthan (Serviceable across India)</li><li><a href="mailto:hello@giftinggesture.in">hello@giftinggesture.in</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="tel:+919057548892">9057548892</a></li><li><a href="https://wa.me/919057548892?text=Hello%20Gifting%20Gesture%2C%20I%20would%20like%20assistance%20with%20a%20gift%20hamper." target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li></ul></div>
