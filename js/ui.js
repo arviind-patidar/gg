@@ -175,18 +175,19 @@ window.GIFTING_UI = (() => {
             <form id="gg-search-form" role="search">
               <div class="field">
                 <label for="gg-search-input" class="field__label">Search by hamper name, item, or occasion</label>
-                <input type="search" id="gg-search-input" class="field__control" placeholder="Try &ldquo;potli&rdquo;, &ldquo;diya&rdquo;, &ldquo;Diwali&rdquo;, or &ldquo;rakhi&rdquo;..." autofocus>
+                <input type="search" id="gg-search-input" class="field__control" placeholder="Try &ldquo;potli&rdquo;, &ldquo;diya&rdquo;, &ldquo;candle&rdquo;, or &ldquo;perfume&rdquo;..." autofocus>
               </div>
             </form>
           </search>
           <div style="margin-block: 1rem 1.25rem;">
             <p class="field__hint" style="margin-block-end: 0.5rem;">Quick filters:</p>
             <div class="filter-pills">
-              <button type="button" class="filter-pill" data-search-preset="potli">Dry Fruit Potli</button>
-              <button type="button" class="filter-pill" data-search-preset="diya">Brass Diya</button>
-              <button type="button" class="filter-pill" data-search-preset="diwali">Diwali</button>
-              <button type="button" class="filter-pill" data-search-preset="rakhi">Rakhi</button>
-              <button type="button" class="filter-pill" data-search-preset="wedding">Wedding</button>
+              <button type="button" class="filter-pill" data-search-preset="potli">Dry Fruits Potli</button>
+              <button type="button" class="filter-pill" data-search-preset="diya">Diya Set</button>
+              <button type="button" class="filter-pill" data-search-preset="platter">Dry Fruits Platter</button>
+              <button type="button" class="filter-pill" data-search-preset="candle">Candle Jar</button>
+              <button type="button" class="filter-pill" data-search-preset="perfume">Perfume &amp; Hanky</button>
+              <button type="button" class="filter-pill" data-search-preset="frame">Photo Frame</button>
             </div>
           </div>
           <div id="gg-search-results" class="products-grid" aria-live="polite"></div>
