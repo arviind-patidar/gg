@@ -19,8 +19,7 @@ window.GIFTING_DATA = (function () {
     { id: 'diwali-gifts', label: 'Diwali Gifts' },
     { id: 'rakhi-gifts', label: 'Rakhi Gifts' },
     { id: 'personalised-gifts', label: 'Personalised Gifts' },
-    { id: 'birthday-anniversary', label: 'Birthday & Anniversary Gifts' },
-    { id: 'corporate-gifting', label: 'Corporate Gifting' }
+    { id: 'birthday-anniversary', label: 'Birthday & Anniversary Gifts' }
   ];
 
   const PRODUCTS = [
@@ -87,7 +86,7 @@ window.GIFTING_DATA = (function () {
       slug: 'traditional-diya-set',
       name: 'Traditional Diya Set',
       category: 'Wedding Return & Festive Gifts',
-      categories: ['wedding-gifts', 'return-gifts', 'wedding-return-gifts', 'festival-gifts', 'diwali-gifts', 'corporate-gifting'],
+      categories: ['wedding-gifts', 'return-gifts', 'wedding-return-gifts', 'festival-gifts', 'diwali-gifts'],
       price: 399,
       featuredBudget: true,
       featuredWedding: true,
@@ -115,8 +114,8 @@ window.GIFTING_DATA = (function () {
       id: 'gg-candle-499',
       slug: 'scented-candle-jar',
       name: 'Scented Candle Jar Box',
-      category: 'Personalised & Corporate Gifts',
-      categories: ['wedding-gifts', 'return-gifts', 'wedding-return-gifts', 'festival-gifts', 'diwali-gifts', 'rakhi-gifts', 'personalised-hampers', 'personalised-gifts', 'birthday-anniversary', 'corporate-gifting'],
+      category: 'Personalised & Festive Gifts',
+      categories: ['wedding-gifts', 'return-gifts', 'wedding-return-gifts', 'festival-gifts', 'diwali-gifts', 'rakhi-gifts', 'personalised-hampers', 'personalised-gifts', 'birthday-anniversary'],
       price: 499,
       featuredBudget: true,
       featuredWedding: false,
@@ -133,7 +132,7 @@ window.GIFTING_DATA = (function () {
       ],
       packaging: 'Corrugated fluted inner cradle inside a linen-textured ivory presentation box.',
       bulkMinQty: 20,
-      bulkNote: 'Custom fragrance label printing and company or couple monograms supported on 30+ boxes.',
+      bulkNote: 'Custom fragrance label printing and family or couple monograms supported on 30+ boxes.',
       images: [
         { src: 'assets/images/products/candle-jar.webp', alt: 'Scented Candle Jar Box with amber glass jar, brass lid, and matchbox in ivory box' },
         { src: 'assets/images/gallery/detail-ribbon-wrapping.webp', alt: 'Sage satin ribbon and cream gift tag styling' },
@@ -145,15 +144,15 @@ window.GIFTING_DATA = (function () {
       slug: 'perfume-with-hanky-set',
       name: 'Perfume & Embroidered Hanky Set',
       category: 'Wedding & Personalised Gifts',
-      categories: ['wedding-gifts', 'return-gifts', 'wedding-return-gifts', 'personalised-hampers', 'personalised-gifts', 'birthday-anniversary', 'corporate-gifting'],
+      categories: ['wedding-gifts', 'return-gifts', 'wedding-return-gifts', 'personalised-hampers', 'personalised-gifts', 'birthday-anniversary'],
       price: 649,
       featuredBudget: true,
       featuredWedding: true,
       personalisable: true,
-      badge: 'Guest & Executive',
+      badge: 'Wedding & Personalised',
       shortDesc: 'Glass eau de parfum mist bottle paired with a finely folded pure cotton embroidered handkerchief.',
       description:
-        'A refined duo created for wedding guests, groomsmen/bridesmaid hampers, birthdays, and thoughtful executive gifts. Combines a warm floral-woody glass perfume bottle with a neatly folded scalloped cotton hanky in a champagne-beige gift box.',
+        'A refined duo created for wedding guests, groomsmen/bridesmaid hampers, birthdays, and thoughtful family gifting. Combines a warm floral-woody glass perfume bottle with a neatly folded scalloped cotton hanky in a champagne-beige gift box.',
       included: [
         'Glass spray perfume mist bottle (50ml) in champagne finish',
         'Soft cotton handkerchief with subtle embroidered border',
@@ -162,7 +161,7 @@ window.GIFTING_DATA = (function () {
       ],
       packaging: 'Die-cut velvet-touch inner insert securing the glass flacon safely alongside the folded linen.',
       bulkMinQty: 20,
-      bulkNote: 'Initial embroidery or custom event sleeve tags available on 25+ wedding and corporate sets.',
+      bulkNote: 'Initial embroidery or custom event sleeve tags available on 25+ wedding and festive sets.',
       images: [
         { src: 'assets/images/products/perfume-hanky-set.webp', alt: 'Perfume and Embroidered Hanky Set inside champagne rigid box with sage ribbon' },
         { src: 'assets/images/gallery/detail-ribbon-wrapping.webp', alt: 'Satin ribbon bow and personalised note detail' },
@@ -174,7 +173,7 @@ window.GIFTING_DATA = (function () {
       slug: 'personalised-keepsake-gift-box',
       name: 'Personalised Keepsake Gift Box',
       category: 'Personalised Gifts',
-      categories: ['wedding-gifts', 'wedding-hampers', 'personalised-hampers', 'personalised-gifts', 'birthday-anniversary', 'corporate-gifting'],
+      categories: ['wedding-gifts', 'wedding-hampers', 'personalised-hampers', 'personalised-gifts', 'birthday-anniversary'],
       price: 799,
       featuredBudget: true,
       featuredWedding: false,
@@ -191,7 +190,7 @@ window.GIFTING_DATA = (function () {
       ],
       packaging: 'Two-piece champagne and sage rigid presentation box tied with hand-knotted satin ribbon.',
       bulkMinQty: 15,
-      bulkNote: 'Custom guest-by-guest name tags or company logo sleeves crafted for weddings and corporate events.',
+      bulkNote: 'Custom guest-by-guest name tags or family event sleeves crafted for weddings and special occasions.',
       images: [
         { src: 'assets/images/products/personalised-gift-box.webp', alt: 'Personalised Keepsake Gift Box with fluted brass-lidded jar and wax-sealed card' },
         { src: 'assets/images/gallery/detail-ribbon-wrapping.webp', alt: 'Custom satin ribbon and personalised wax seal card' },
@@ -203,7 +202,7 @@ window.GIFTING_DATA = (function () {
       slug: 'decorative-stand-photo-frame',
       name: 'Decorative Brass-Stand Photo Frame',
       category: 'Wedding & Personalised Gifts',
-      categories: ['wedding-gifts', 'wedding-hampers', 'return-gifts', 'personalised-hampers', 'personalised-gifts', 'birthday-anniversary', 'corporate-gifting'],
+      categories: ['wedding-gifts', 'wedding-hampers', 'return-gifts', 'personalised-hampers', 'personalised-gifts', 'birthday-anniversary'],
       price: 899,
       featuredBudget: true,
       featuredWedding: true,
@@ -220,7 +219,7 @@ window.GIFTING_DATA = (function () {
       ],
       packaging: 'Protective corner cushions in a warm ivory linen box finished with sage ribbon.',
       bulkMinQty: 15,
-      bulkNote: 'Print insert cards can carry couple monograms, anniversary dates, or corporate milestone notes.',
+      bulkNote: 'Print insert cards can carry couple monograms, wedding dates, or anniversary milestone notes.',
       images: [
         { src: 'assets/images/products/decorative-photo-frame.webp', alt: 'Decorative Brass-Stand Photo Frame with arched gold tabletop easel in ivory box' },
         { src: 'assets/images/gallery/detail-diya-brass.webp', alt: 'Brushed antique brass craft detail' },
@@ -232,12 +231,12 @@ window.GIFTING_DATA = (function () {
       slug: 'dry-fruits-platter',
       name: 'Assorted Dry Fruits Platter',
       category: 'Wedding & Festive Hampers',
-      categories: ['wedding-gifts', 'wedding-hampers', 'festival-gifts', 'diwali-gifts', 'corporate-gifting'],
+      categories: ['wedding-gifts', 'wedding-hampers', 'festival-gifts', 'diwali-gifts'],
       price: 999,
       featuredBudget: true,
       featuredWedding: true,
       personalisable: true,
-      badge: 'Wedding & Corporate',
+      badge: 'Wedding & Festive',
       shortDesc: 'Round brass-rimmed wooden & cane serving platter filled with four graded dry fruits and rose petals.',
       description:
         'Created for hospitality room trays, family gifting, and Diwali exchanges. A handcrafted round wooden and cane platter divided into four neat compartments holding whole almonds, cashews, green pistachios, and golden raisins garnished with dried rose petals.',
@@ -249,7 +248,7 @@ window.GIFTING_DATA = (function () {
       ],
       packaging: 'Hygienically shrink-sealed platter presented inside an outer champagne protective box or clear ribbon wrap.',
       bulkMinQty: 15,
-      bulkNote: 'Widely chosen for hotel room welcome hampers, Diwali client gifts, and Shagun gifting.',
+      bulkNote: 'Widely chosen for hotel room welcome hampers, Diwali family gifts, and Shagun gifting.',
       images: [
         { src: 'assets/images/products/dry-fruit-platter.webp', alt: 'Assorted Dry Fruits Platter in round brass-rimmed wooden and cane tray' },
         { src: 'assets/images/gallery/detail-curated-jars.webp', alt: 'Graded gourmet almonds and pistachios close-up' },
@@ -261,7 +260,7 @@ window.GIFTING_DATA = (function () {
       slug: 'dry-fruit-mithai-combo',
       name: 'Dry Fruit & Mithai Combo',
       category: 'Wedding & Festival Signatures',
-      categories: ['wedding-gifts', 'wedding-hampers', 'festival-gifts', 'diwali-gifts', 'rakhi-gifts', 'birthday-anniversary', 'corporate-gifting'],
+      categories: ['wedding-gifts', 'wedding-hampers', 'festival-gifts', 'diwali-gifts', 'rakhi-gifts', 'birthday-anniversary'],
       price: 1299,
       featuredBudget: true,
       featuredWedding: true,
@@ -274,7 +273,7 @@ window.GIFTING_DATA = (function () {
         'Assorted Kaju Katli & Dry Fruit Barfi mithai box (250g)',
         '2 brass-lidded glass jars of almonds & green pistachios',
         'Signature champagne-beige magnetic keepsake box',
-        'Personalised wedding, Diwali, or corporate welcome card'
+        'Personalised wedding, Diwali, or celebration card'
       ],
       packaging: 'Compartmentalised ivory insert tray with twin jar cradles, sealed freshness wrap, and sage ribbon.',
       bulkMinQty: 15,
@@ -322,13 +321,6 @@ window.GIFTING_DATA = (function () {
       href: 'personalised-hampers.html#birthday-anniversary',
       image: 'assets/images/occasions/birthday-anniversary.webp',
       alt: 'Decorative brass-stand photo frame inside a champagne linen gift box'
-    },
-    {
-      title: 'Corporate Gifts',
-      subtitle: 'Candles, Platters & Sets',
-      href: 'corporate-gifting.html',
-      image: 'assets/images/occasions/corporate-gifts.webp',
-      alt: 'Amber scented candle jar keepsake box for corporate gifting'
     }
   ];
 

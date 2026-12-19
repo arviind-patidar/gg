@@ -121,7 +121,7 @@
 
 @media (min-width: 1100px) {
   .occasions-grid {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }
 
@@ -659,7 +659,7 @@
   font-weight: 700;
 }
 
-/* 11. About / Corporate / Policy Prose */
+/* 11. About / Policy Prose */
 .prose-card {
   padding: clamp(1.5rem, 3vw, 2.5rem);
   border-radius: var(--radius-md);

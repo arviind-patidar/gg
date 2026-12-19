@@ -111,7 +111,7 @@
     }
 
     // ----------------------------------------------------------------------
-    // 2. COLLECTION PAGES (Wedding, Return, Festival, Personalised, Corporate)
+    // 2. COLLECTION PAGES (Wedding, Return, Festival, Personalised)
     // ----------------------------------------------------------------------
     if (page === 'collection') {
       const grid = document.getElementById('collection-grid');
@@ -158,7 +158,7 @@
         grid.innerHTML = items
           .map((p) =>
             UI.renderProductCard(p, {
-              showBulkHint: defaultCategory === 'return-gifts' || defaultCategory === 'corporate-gifting'
+              showBulkHint: defaultCategory === 'return-gifts'
             })
           )
           .join('');
@@ -294,7 +294,6 @@
                                 <option value="Engagement / Haldi / Mehendi">Engagement / Haldi / Mehendi</option>
                                 <option value="Diwali / Rakhi / Festival">Diwali / Rakhi / Festival</option>
                                 <option value="Birthday / Anniversary">Birthday / Anniversary</option>
-                                <option value="Corporate Gifting">Corporate Gifting</option>
                               </select>
                             </div>
                           </div>

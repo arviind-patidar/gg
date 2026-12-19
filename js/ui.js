@@ -125,7 +125,6 @@ window.GIFTING_UI = (() => {
       { label: 'Return Gifts', href: 'return-gifts.html' },
       { label: 'Festival Gifts', href: 'festival-gifts.html' },
       { label: 'Personalised Gifts', href: 'personalised-hampers.html' },
-      { label: 'Corporate Gifting', href: 'corporate-gifting.html' },
       { label: 'Bulk Order Enquiry', href: 'bulk-order.html' },
       { label: 'About Us', href: 'about.html' },
       { label: 'Contact Us', href: 'contact.html' }
